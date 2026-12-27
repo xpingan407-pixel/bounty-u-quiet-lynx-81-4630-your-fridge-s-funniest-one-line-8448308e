@@ -1,0 +1,1 @@
+Cut the "marketing fluff and unnecessary jargon" to fit 120 characters.

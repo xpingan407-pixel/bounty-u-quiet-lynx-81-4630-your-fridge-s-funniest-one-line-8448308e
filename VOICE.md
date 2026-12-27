@@ -1,0 +1,1 @@
+The fridge complains in a weary, slightly grumpy tone—like a tired parent repeatedly asking everyone to close the door, muttering about energy bills and dwindling leftovers.

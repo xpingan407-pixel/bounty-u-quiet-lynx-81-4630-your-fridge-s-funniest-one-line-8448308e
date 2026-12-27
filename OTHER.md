@@ -1,0 +1,1 @@
+I'm tired of being opened only when you need to rehearse leftovers—give me a chance to shine as a creative cooking partner, not just a defrosting device!
